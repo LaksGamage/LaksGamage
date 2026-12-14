@@ -15,10 +15,10 @@
 </p>
 
 ## 📌 About Me
-<table style="text-align: justify;>
+<table >
 <tr>
 
-<td width="80%">
+<td  style="text-align: justify; width="80%">
 
 <strong> 🚀 Information Systems Undergraduate building web applications and digital solutions.
 
