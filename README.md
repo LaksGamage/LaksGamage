@@ -20,7 +20,7 @@
 
 <td width="80%">
 
-🚀 Information Systems Undergraduate building web applications and digital solutions.
+<strong> 🚀 Information Systems Undergraduate building web applications and digital solutions.
 
 💻 Web Developer passionate about creating clean and user-friendly applications.
 
@@ -28,7 +28,7 @@
 
 🌱 Learning, building, and growing through software development.
 
-🔥 Turning ideas into web applications and digital experiences.
+🔥 Turning ideas into web applications and digital experiences. <strong>
 
 </td>
 
