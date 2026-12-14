@@ -15,7 +15,7 @@
 </p>
 
 ## 📌 About Me
-<table>
+<table style="text-align: justify;>
 <tr>
 
 <td width="80%">
